@@ -1,0 +1,32 @@
+{
+  "name": "melodygen",
+  "version": "2.0.0",
+  "description": "Algorithmic melody generator using fractal expansion and serial techniques, with LilyPond output",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "start:serial": "tsx src/serialComposition.ts",
+    "start:modulation": "tsx src/randomMelodyModulatory.ts",
+    "lint": "eslint eslint.config.js src/ test/",
+    "lint:fix": "eslint eslint.config.js src/ test/ --fix",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run lint && npm run test"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@tsconfig/node22": "^22.0.5",
+    "tonal": "^6.3.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.7",
+    "@typescript-eslint/eslint-plugin": "^8.56.0",
+    "@typescript-eslint/parser": "^8.56.0",
+    "eslint": "^10.0.1",
+    "tsx": "^4.21.0",
+    "typescript-eslint": "^8.56.0"
+  }
+}
